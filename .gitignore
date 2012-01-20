@@ -9,3 +9,5 @@ build/tools/yuidoc/.git/*
 build/output/
 build/tmp/
 /.idea/
+config.bat
+node_modules
